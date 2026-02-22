@@ -1,0 +1,10 @@
+*.wav
+*.yaml
+*.png
+*.pyc
+*.log
+*.json
+*.onnx
+*.ckpt
+*.pth
+*.th
